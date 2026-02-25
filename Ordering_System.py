@@ -83,7 +83,7 @@ def delete_user():
 #add_user("mico", "admin0001", "cashier", "mic0@gmail.com")
 #add_user("paul", "admin0002", "cashier", "pa6308191@gmail.com")
 
-add_user("amiel", "admin0003", "admin", "amiel@gmail.com")
+#add_user("amiel", "admin0003", "admin", "amiel@gmail.com")
 #add_user("ivan", "admin0004", "admin")
 #add_user("kyle", "admin0005", "admin")
 #delete_user()
